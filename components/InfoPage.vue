@@ -33,7 +33,7 @@ function addContact() {
   <main class="card-page" role="main">
     <section class="hero">
       <div style="display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap;">
-        <img src="../public/logo(kolominsky).png" alt="Company Logo" style="width: min(250px, 30vw); height: auto; margin-top: 10px;">
+        <img src="../public/logo(kolominsky).png" alt="Company Logo" style="width: min(250px, 50vw); height: auto; margin-top: 10px;">
         <img src="../public/logo(torabika).png" alt="Company Logo" style="width: min(150px, 30vw); height: auto; margin-top: 10px;">
       </div>
       <h1 class="name">Имамбердинов Шухрат Аблихятович</h1>
